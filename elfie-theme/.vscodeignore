@@ -1,0 +1,10 @@
+.git/
+.github/
+node_modules/
+.vscode/
+**/*.map
+**/*.ts
+**/*.tsx
+**/*.md
+!README.md
+*.vsix

@@ -1,0 +1,22 @@
+{
+  "name": "vscode-elfie-theme",
+  "displayName": "Elfie",
+  "publisher": "elfie",
+  "version": "0.0.1",
+  "description": "Elfie – a dark, neutral variant with softer foreground and amber variables.",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Elfie",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Elfie-color-theme.json"
+      }
+    ]
+  }
+}
